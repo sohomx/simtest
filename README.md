@@ -13,14 +13,16 @@ SimTest is a zero-config test harness for validating multi-step LLM agents built
 
 It loads your agent graph, generates deterministic seed inputs, runs them in a sandbox, and produces detailed cost/latency/failure/coverage reports. Ideal for teams shipping LLM agents in production requiring CI-grade reliability.
 
+Gauntlet, its 96-scenario money-handling pack, lives at https://github.com/light-research/gauntlet
+
 ---
 
 ## Installation
 
-Install via PyPI:
+Install directly from GitHub (simtest is not published on PyPI yet):
 
 ```bash
-pip install simtest
+pip install git+https://github.com/sohomx/simtest.git
 ```
 
 Or clone the repository:
